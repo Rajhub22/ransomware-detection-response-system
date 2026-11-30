@@ -1,0 +1,29 @@
+
+app:
+  name: "Ransomware Detection and Response System"
+  environment: "development"
+  simulation_mode: true
+
+monitoring:
+  watch_paths:
+    - "data/sandbox"
+  recursive: true
+  sample_size_bytes: 65536
+
+detection:
+  window_seconds: 60
+  modified_files_threshold: 20
+  rename_threshold: 10
+  high_entropy_threshold: 7.2
+
+threat_weights:
+  rapid_encryption: 40
+  mass_rename: 30
+  high_entropy: 25
+  cpu_spike: 15
+  unknown_program: 10
+
+logging:
+  directory: "logs"
+  rotation: "1 MB"
+  retention: 7
