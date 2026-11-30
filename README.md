@@ -89,7 +89,7 @@ rdrs/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Rajhub22/ransomware-detection-response-system.git
 cd rdrs
 ```
 
